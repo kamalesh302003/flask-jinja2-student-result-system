@@ -1,0 +1,1 @@
+console.log("The result page is working")

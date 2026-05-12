@@ -1,0 +1,24 @@
+
+<html>
+<head> 
+<title>Form Tags</title>
+<link rel="stylesheet" href="{{url_for('static',filename='css/style4.css')}}"/>
+</head>
+</head>
+<body>
+<h1><i><b>Form Elements</b></i></h1>
+<form action="/submit"  method='post'>
+    <label for="Science">Science:</label>
+    <input type="text" id="science" name="science"><br><br>
+    <label for="Maths">Maths:</label>
+    <input type="text" id="maths" name="maths"> <br><br>
+    <label for="C">C:</label>
+    <input type="text" id="c" name="c"><br><br>
+    <label for="Data Science">Data Science:</label>
+    <input type="text" id="datascience" name="datascience"><br><br>
+    <input type="submit"  name="Submit">
+</form>
+<p>If you click the "Submit" button, the form-data will be sent to a page called "/submit".</p>
+<script src="{{url_for('static',filename='js/script2.js')}}"></script>
+</body>
+</html>

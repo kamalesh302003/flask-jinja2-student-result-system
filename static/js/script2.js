@@ -1,0 +1,1 @@
+console.log("The Registration Page is Loading")

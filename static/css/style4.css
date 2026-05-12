@@ -1,0 +1,11 @@
+body{
+    background-color: hsl(345, 46%, 70%);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+h1{
+    background-color:#67c8e0 ;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 300;
+    font-style: unset;
+    background-size: 0rex;
+}

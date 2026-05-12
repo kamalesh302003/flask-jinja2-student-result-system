@@ -1,0 +1,15 @@
+<html>
+<head>
+<title>Final Result</title>
+<link rel="stylesheet" href="{{url_for('static',filename='css/style2.css')}}"/>
+</head>
+<body>
+    <h2><b><i><u>Final Result:</u></i></b></h2>
+    {% for key,value in result.items()   %}
+     {# This is the comment section #}
+        <p><strong>{{ key }}:</strong> {{ value }}</p>
+     {% endfor %}
+<img src="{{url_for('static',filename='images/finalresult1.jpg')}}" alt="Finalresult"/>
+<script src="{{url_for('static',filename='js/script.js')}}"></script>
+</body>
+</html>
