@@ -1,0 +1,1 @@
+A Flask web application that calculates student average marks, displays pass/fail results, uses dynamic URL routing, redirects, form submission handling, and Jinja2 templates for rendering result pages.
