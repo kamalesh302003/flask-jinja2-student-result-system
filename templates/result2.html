@@ -1,18 +1,32 @@
-
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    
-<title>Final Result:</title>
-<link rel="stylesheet" href="{{url_for('static',filename='css/style3.css')}}"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
-<h2><b><i><u>Final Results</u></i></b></h2>
-{% if result>=50 %}
-<h1><i>You have passed with marks {{result}}</i></h1>
-{% else %}
-<h2><i>You have failed with marks {{result}}</i></h2>
-{% endif %}
-<img src="{{url_for('static',filename='images/finalresult1.jpg')}}" alt="Image"/>
-<script src="{{url_for('static',filename='js/script1.js')}}"></script>
+    <header class="site-header">
+        <div class="logo">Result Dashboard</div>
+        <nav class="site-nav">
+            <a href="{{ url_for('welcome') }}">Home</a>
+            <a href="{{ url_for('submit') }}">Try Again</a>
+        </nav>
+    </header>
+    <main class="page-layout">
+        <section class="card result-card">
+            <h1>Final Score Report</h1>
+            {% if result >= 50 %}
+                <div class="status-banner passed">You have passed with marks {{ result }}</div>
+            {% else %}
+                <div class="status-banner failed">You have failed with marks {{ result }}</div>
+            {% endif %}
+            <img src="{{ url_for('static', filename='images/finalresult1.jpg') }}" alt="Result illustration">
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>Instant pass/fail feedback with a polished result page.</p>
+    </footer>
 </body>
 </html>

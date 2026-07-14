@@ -1,15 +1,36 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<title>Final Result</title>
-<link rel="stylesheet" href="{{url_for('static',filename='css/style2.css')}}"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
-    <h2><b><i><u>Final Result:</u></i></b></h2>
-    {% for key,value in result.items()   %}
-     {# This is the comment section #}
-        <p><strong>{{ key }}:</strong> {{ value }}</p>
-     {% endfor %}
-<img src="{{url_for('static',filename='images/finalresult1.jpg')}}" alt="Finalresult"/>
-<script src="{{url_for('static',filename='js/script.js')}}"></script>
+    <header class="site-header">
+        <div class="logo">Result Dashboard</div>
+        <nav class="site-nav">
+            <a href="{{ url_for('welcome') }}">Home</a>
+            <a href="{{ url_for('submit') }}">Retake Test</a>
+        </nav>
+    </header>
+    <main class="page-layout">
+        <section class="card result-card">
+            <h1>Final Result</h1>
+            <div class="result-list">
+                {% for key, value in result.items() %}
+                    <div class="result-row">
+                        <span>{{ key }}</span>
+                        <strong>{{ value }}</strong>
+                    </div>
+                {% endfor %}
+            </div>
+            <img src="{{ url_for('static', filename='images/finalresult1.jpg') }}" alt="Final result illustration">
+            <a class="button secondary" href="{{ url_for('submit') }}">Try Again</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>Beautiful results made with Flask and Jinja2.</p>
+    </footer>
 </body>
 </html>

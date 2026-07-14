@@ -3,10 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Python Flask</title>
-    <link rel="stylesheet" href="{{url_for('static',filename='css/style.css')}}"/>
+    <title>Python Flask Result App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
-    <h1><b><i>Welcome to Python Flask</i></b></h1>
+    <header class="site-header">
+        <div class="logo">Result Dashboard</div>
+        <nav class="site-nav">
+            <a href="{{ url_for('welcome') }}">Home</a>
+            <a href="{{ url_for('submit') }}">Take Test</a>
+        </nav>
+    </header>
+    <main class="page-layout">
+        <section class="hero-card">
+            <h1>Welcome to Python Flask</h1>
+            <p>Use the form to enter your marks and get a beautifully styled result screen.</p>
+            <a class="button" href="{{ url_for('submit') }}">Open Score Form</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>Minimal Flask UI with modern styling.</p>
+    </footer>
 </body>
 </html>

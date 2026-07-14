@@ -1,24 +1,38 @@
-
-<html>
-<head> 
-<title>Form Tags</title>
-<link rel="stylesheet" href="{{url_for('static',filename='css/style4.css')}}"/>
-</head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Score Input</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
-<h1><i><b>Form Elements</b></i></h1>
-<form action="/submit"  method='post'>
-    <label for="Science">Science:</label>
-    <input type="text" id="science" name="science"><br><br>
-    <label for="Maths">Maths:</label>
-    <input type="text" id="maths" name="maths"> <br><br>
-    <label for="C">C:</label>
-    <input type="text" id="c" name="c"><br><br>
-    <label for="Data Science">Data Science:</label>
-    <input type="text" id="datascience" name="datascience"><br><br>
-    <input type="submit"  name="Submit">
-</form>
-<p>If you click the "Submit" button, the form-data will be sent to a page called "/submit".</p>
-<script src="{{url_for('static',filename='js/script2.js')}}"></script>
+    <header class="site-header">
+        <div class="logo">Result Dashboard</div>
+        <nav class="site-nav">
+            <a href="{{ url_for('welcome') }}">Home</a>
+            <a href="{{ url_for('submit') }}">Return to Form</a>
+        </nav>
+    </header>
+    <main class="page-layout">
+        <section class="card">
+            <h1>Exam Score Calculator</h1>
+            <form action="{{ url_for('submit') }}" method="post" class="score-form">
+                <label for="science">Science</label>
+                <input type="number" id="science" name="science" min="0" max="100" step="1" placeholder="Enter science marks" required>
+                <label for="maths">Maths</label>
+                <input type="number" id="maths" name="maths" min="0" max="100" step="1" placeholder="Enter maths marks" required>
+                <label for="c">C</label>
+                <input type="number" id="c" name="c" min="0" max="100" step="1" placeholder="Enter C marks" required>
+                <label for="datascience">Data Science</label>
+                <input type="number" id="datascience" name="datascience" min="0" max="100" step="1" placeholder="Enter data science marks" required>
+                <button type="submit" class="button">Submit Scores</button>
+            </form>
+            <p class="help-text">Submit your marks to view a clean, modern result page.</p>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>Responsive form design with Flask.</p>
+    </footer>
 </body>
 </html>

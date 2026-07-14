@@ -3,11 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><b>Mark of a Person</b></title>
-    <link rel="stylesheet" href="{{url_for('static',filename='css/style1.css')}}"/>
+    <title>Result Status</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
-    <h1>Based on the mark you have {{result}}</h1>
-<img src="{{url_for('static',filename='images/result.jpg')}}" alt="Result"/>
+    <header class="site-header">
+        <div class="logo">Result Dashboard</div>
+        <nav class="site-nav">
+            <a href="{{ url_for('welcome') }}">Home</a>
+            <a href="{{ url_for('submit') }}">Enter Scores</a>
+        </nav>
+    </header>
+    <main class="page-layout">
+        <section class="card result-card">
+            <h1>Score Status</h1>
+            <p class="highlight">Based on the mark you have <strong>{{ result }}</strong></p>
+            <img src="{{ url_for('static', filename='images/result.jpg') }}" alt="Result illustration">
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>Styled result screen for quick feedback.</p>
+    </footer>
 </body>
 </html>
