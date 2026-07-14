@@ -83,6 +83,3 @@ Responsive Bootstrap UI
 Kamalesh Chandrasekaran
 GitHub: (https://github.com/kamalesh302003/flask-jinja2-student-result-system)
 LinkedIn: https://www.linkedin.com/in/kamalesh-chandrasekaran-6a881728b
-⭐ Support
-
-If you found this project useful, consider giving it a ⭐ Star on GitHub to support future development.
